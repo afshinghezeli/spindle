@@ -209,7 +209,7 @@ jobs:
 
       # Releases only, once the tap exists: the repository variable HOMEBREW_TAP names it (for
       # example homebrew-tap), and the release GitHub App is installed on it.
-      - uses: actions/create-github-app-token@bcd2ba49218906704ab6c1aa796996da409d3eb1 # v3.2.0
+      - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         id: tap-token
         if: inputs.channel == '' && vars.HOMEBREW_TAP != '' && vars.RELEASE_APP_CLIENT_ID != ''
         with:
